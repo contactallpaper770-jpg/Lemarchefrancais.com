@@ -1,0 +1,6 @@
+{
+  "name": "Le Marché Français",
+  "description": "Application officielle Le Marché Français — épicerie et produits français en Israël.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
